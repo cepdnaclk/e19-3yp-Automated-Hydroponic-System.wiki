@@ -1,5 +1,5 @@
 # HydroGrowPro (Automated Hydroponic System)
-![logo](https://github.com/cepdnaclk/e19-3yp-Automated-Hydroponic-System/assets/111074993/5e10d8b0-0223-4833-8ab1-a1eb6d7109c1)
+![logo](https://github.com/cepdnaclk/e19-3yp-Automated-Hydroponic-System/assets/111074993/c99f38d6-5f21-41cf-ba23-247193ef5580)
 
 ___
 
